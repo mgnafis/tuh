@@ -1,0 +1,9 @@
+streamlit
+streamlit-webrtc
+deepface
+tf-keras
+opencv-python-headless
+numpy
+pandas
+h5py
+pillow
