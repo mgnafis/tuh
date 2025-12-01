@@ -1,9 +1,10 @@
 streamlit
 streamlit-webrtc
 deepface
+tensorflow-cpu
 tf-keras
 opencv-python-headless
-numpy
+numpy==1.24.3
 pandas
-h5py
 pillow
+h5py
